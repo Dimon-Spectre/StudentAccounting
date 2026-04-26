@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/StudentAccounting.iml" filepath="$PROJECT_DIR$/StudentAccounting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentAccounting.API/StudentAccounting.API.iml" filepath="$PROJECT_DIR$/StudentAccounting.API/StudentAccounting.API.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentAccounting.BLL/StudentAccounting.BLL.iml" filepath="$PROJECT_DIR$/StudentAccounting.BLL/StudentAccounting.BLL.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentAccounting.DAL/StudentAccounting.DAL.iml" filepath="$PROJECT_DIR$/StudentAccounting.DAL/StudentAccounting.DAL.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentAccounting.Tests/StudentAccounting.Tests.iml" filepath="$PROJECT_DIR$/StudentAccounting.Tests/StudentAccounting.Tests.iml" />
+    </modules>
+  </component>
+</project>
